@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> ... مراد محمد النجار c52934 ... </title>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <h1>مرحباً بك في صفحتي</h1>
+  
+  <div>
+    هذا نص داخل عنصر div و<strong>نص عريض</strong> و<em>نص مائل</em> و<span>عنصر span</span>.
+  </div>
+
+  <ul>
+    <li>العنصر الأول</li>
+    <li>العنصر الثاني</li>
+    <li>العنصر الثالث</li>
+  </ul>
+
+  <p>
+    <a href="https://www.google.com">رابط 1</a>
+    <a href="https://www.youtube.com">رابط 2</a>
+    <a href="https://github.com">رابط 3</a>
+  </p>
+</body>
+</html>
